@@ -1,0 +1,7 @@
+The largest capacity hard drive I could find on Newegg is a Seagate IronWolf Pro that’s 22TB large and costs $410.
+
+The largest capacity SSD I could find on Newegg is a Micron 9400 that’s 30TB large and costs $3,215.
+
+I’m comparing 2 8TB hard drives, the WD Blue WD80EAZZ which is $130, and the WD Red Plus which is $205. I think the reason the Red Plus is $70 more is because it’s stated as a “NAS HDD”, while the Blue is a “PC HDD”, which means that the Red is built to be used in a network storage device or a server that uses RAID, it even states it comes with NASware firmware, while the Blue is made more for a general consumer looking for more storage in their home PC.
+
+I’m comparing the Seagate BarraCuda NE-ST8000DM004 8TB to the SAMSUNG 870 QVO Series 2.5" 8TB. The BarraCuda has a 256MB cache, while the Samsung has no cache because SSD’s don’t need cache. The Barracuda hard drive has a RPM, which is revolution per minute, of 5400 RPM, and while the Samsung doesn’t have an RPM because it has no moving parts, it does have a max sequential read speed of 560 MBps and a max sequential write speed of 530 MBps. I also found it interesting that the SSD had AES 256-bit encryption while the hard drive had nothing.
