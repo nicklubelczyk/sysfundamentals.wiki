@@ -1,0 +1,3 @@
+1. The Task Scheduler can be used by someone maliciously because they could place some sort of virus or malware on a victim’s PC, and then use the task scheduler to make it persistent, like making a keylogger run on startup or have the user’s data exfiltrated at a certain time. 
+
+2. The event viewer could be useful when investigating a security incident because it can be used like an archive of every command and task that was run on the PC, and its logs could be useful in finding out whatever happened in the background.
